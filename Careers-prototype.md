@@ -34,6 +34,6 @@
 <img src="https://user-images.githubusercontent.com/59943196/109494552-64a1a200-7ad1-11eb-8cc4-209507281924.png" width="20%" height="20%">
 <img src="https://user-images.githubusercontent.com/59943196/109494558-65d2cf00-7ad1-11eb-87f2-2b089671dab4.png" width="20%" height="20%">
 
-### 
-<img src="" width="20%" height="20%">
-<img src="" width="20%" height="20%">
+### 알림, 고객센터
+<img src="https://user-images.githubusercontent.com/59943196/109495030-0de89800-7ad2-11eb-816d-33f9bfcb8c6a.png" width="20%" height="20%">
+<img src="https://user-images.githubusercontent.com/59943196/109495033-0f19c500-7ad2-11eb-8d63-151108fb7680.png" width="20%" height="20%">
