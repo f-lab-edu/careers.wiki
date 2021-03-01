@@ -15,15 +15,25 @@
 <img src="https://user-images.githubusercontent.com/59943196/109492056-b9dbb480-7acd-11eb-98f6-aeae010f6578.png" width="20%" height="20%">
 <img src="https://user-images.githubusercontent.com/59943196/109492060-bb0ce180-7acd-11eb-827c-bc526918d840.png" width="20%" height="20%">
 
-### 메인화면(댓글 보기)
+### 메인화면(댓글 보기), 메인화면(댓글 수정)
 <img src="https://user-images.githubusercontent.com/59943196/109492066-bc3e0e80-7acd-11eb-8277-c2d65d71991b.png" width="20%" height="20%">
-<img src="" width="20%" height="20%">
-<img src="" width="20%" height="20%">
+<img src="https://user-images.githubusercontent.com/59943196/109494483-52276880-7ad1-11eb-8c5e-f81ebe0abbe0.png" width="20%" height="20%">
 
-###
-<img src="" width="20%" height="20%">
-<img src="" width="20%" height="20%">
-<img src="" width="20%" height="20%">
+### 메인화면(큐레이터), 메인화면(큐레이터-검색), 메인화면(큐레이터 보기)
+<img src="https://user-images.githubusercontent.com/59943196/109494487-53589580-7ad1-11eb-8924-f839ad900c50.png" width="20%" height="20%">
+<img src="https://user-images.githubusercontent.com/59943196/109494499-56ec1c80-7ad1-11eb-9460-35cf10bc54fe.png" width="20%" height="20%">
+<img src="https://user-images.githubusercontent.com/59943196/109494526-5eabc100-7ad1-11eb-9b6b-d202dcc54c7e.png" width="20%" height="20%">
 
-###
+### 메인화면(마이페이지-도움이 된 컨텐츠), 메인화면(마이페이지-작성한 코멘트), 메인화면(마이페이지-프로필 등록)
+<img src="https://user-images.githubusercontent.com/59943196/109494533-5fdcee00-7ad1-11eb-9b0a-2d52df8e422b.png" width="20%" height="20%">
+<img src="https://user-images.githubusercontent.com/59943196/109494539-610e1b00-7ad1-11eb-99af-83568d1d5734.png" width="20%" height="20%">
+<img src="https://user-images.githubusercontent.com/59943196/109494545-62d7de80-7ad1-11eb-934c-3418e0c6e831.png" width="20%" height="20%">
+
+### 계정관리, 회원탈퇴, 비밀번호 변경
+<img src="https://user-images.githubusercontent.com/59943196/109494549-64090b80-7ad1-11eb-9b15-57d72ae8f9c0.png" width="20%" height="20%">
+<img src="https://user-images.githubusercontent.com/59943196/109494552-64a1a200-7ad1-11eb-8cc4-209507281924.png" width="20%" height="20%">
+<img src="https://user-images.githubusercontent.com/59943196/109494558-65d2cf00-7ad1-11eb-87f2-2b089671dab4.png" width="20%" height="20%">
+
+### 
+<img src="" width="20%" height="20%">
 <img src="" width="20%" height="20%">
