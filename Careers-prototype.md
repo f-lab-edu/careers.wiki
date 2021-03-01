@@ -17,3 +17,13 @@
 
 ### 메인화면(댓글 보기)
 <img src="https://user-images.githubusercontent.com/59943196/109492066-bc3e0e80-7acd-11eb-8277-c2d65d71991b.png" width="20%" height="20%">
+<img src="" width="20%" height="20%">
+<img src="" width="20%" height="20%">
+
+###
+<img src="" width="20%" height="20%">
+<img src="" width="20%" height="20%">
+<img src="" width="20%" height="20%">
+
+###
+<img src="" width="20%" height="20%">
