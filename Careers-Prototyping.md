@@ -6,7 +6,7 @@
 <h4>회원</h4>
 <table>
 <tr>
-<td><img src="https://user-images.githubusercontent.com/59943196/109764569-13abbe00-7c37-11eb-9681-c26e8eb464e0.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/109808024-f9d79e80-7c69-11eb-889a-1b2d1e4b9de6.png"></td>
 <td><img src="https://user-images.githubusercontent.com/59943196/109764571-14dceb00-7c37-11eb-9729-d48850786382.png"></td>
 <td><img src="https://user-images.githubusercontent.com/59943196/109764573-14dceb00-7c37-11eb-85bc-d256fc430884.png"></td>
 </tr>
@@ -83,7 +83,7 @@
 <table>
 <tr>
 <td><img src="https://user-images.githubusercontent.com/59943196/109764670-3211b980-7c37-11eb-87e6-22ad7d9a5d8c.png"></td>
-<td><img src="https://user-images.githubusercontent.com/59943196/109764675-32aa5000-7c37-11eb-90e4-f9c84d174021.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/109808029-fba16200-7c69-11eb-8bd5-9d9319fd5dbd.png"></td>
 <td><img src="https://user-images.githubusercontent.com/59943196/109764676-32aa5000-7c37-11eb-9176-1fa208a7b24b.png"></td>
 </tr>
 <tr>
