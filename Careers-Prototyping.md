@@ -1,19 +1,105 @@
-<h3>카카오 오븐 링크 : https://ovenapp.io/view/CuWJucyLGAxXEOEg2G96rRRpwpn1FNUy/</h3>
+카카오 오븐 링크 : https://ovenapp.io/view/CuWJucyLGAxXEOEg2G96rRRpwpn1FNUy/
 
 <br/>
 
-<div>
-<table width="20%" height="20%">
+<div style="text-align: center;">
+<h4>회원</h4>
+<table>
 <tr>
 <td><img src="https://user-images.githubusercontent.com/59943196/109764569-13abbe00-7c37-11eb-9681-c26e8eb464e0.png"></td>
 <td><img src="https://user-images.githubusercontent.com/59943196/109764571-14dceb00-7c37-11eb-9729-d48850786382.png"></td>
 <td><img src="https://user-images.githubusercontent.com/59943196/109764573-14dceb00-7c37-11eb-85bc-d256fc430884.png"></td>
 </tr>
 <tr>
-<td></td>
-<td></td>
-<td></td>
+<td>회원가입</td>
+<td>로그인</td>
+<td>비밀번호 찾기</td>
 </tr>
 </table>
-<>
+
+<br/>
+<h4>메인</h4>
+<table>
+<tr>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764574-15758180-7c37-11eb-8f17-1467959a30ee.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764576-160e1800-7c37-11eb-8926-f3494d0ba4fe.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764577-160e1800-7c37-11eb-99a3-ffc3fe2967b1.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764578-16a6ae80-7c37-11eb-8dfa-e7bb17895109.png"></td>
+</tr>
+<tr>
+<td>메인</td>
+<td>피드 작성</td>
+<td>피드 보기</td>
+<td>피드 수정</td>
+</tr>
+<tr>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764580-16a6ae80-7c37-11eb-8557-f0b5da786225.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764584-173f4500-7c37-11eb-833c-0ed76b85b4d0.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764586-17d7db80-7c37-11eb-800a-7c0bb75c710e.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764656-2f16c900-7c37-11eb-9e9b-9f6b698a3846.png"></td>
+</tr>
+<tr>
+<td>투표 작성</td>
+<td>투표 보기</td>
+<td>댓글 보기</td>
+<td>댓글 작성</td>
+</tr>
+</table>
+<br/>
+
+<h4>큐레이터</h4>
+<table>
+<tr>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764658-3047f600-7c37-11eb-81e9-7f58f0cb3b3e.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764659-3047f600-7c37-11eb-9748-cb1770c3cd5a.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764661-30e08c80-7c37-11eb-8ad1-7b4af030f53d.png"></td>
+</tr>
+<tr>
+<td>메인</td>
+<td>검색</td>
+<td>자세히 보기</td>
+</tr>
+</table>
+
+<br/>
+
+<h4>마이페이지</h4>
+<table>
+<tr>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764665-30e08c80-7c37-11eb-8e71-0a9dd6eabbe8.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764668-31792300-7c37-11eb-8799-9aa42d1cc693.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764661-30e08c80-7c37-11eb-8ad1-7b4af030f53d.png"></td>
+</tr>
+<tr>
+<td>메인-도움이 된 피드</td>
+<td>메인-작성한 피드</td>
+<td>프로필 편집</td>
+</tr>
+</table>
+
+<br/>
+
+<h4>설정</h4>
+<table>
+<tr>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764670-3211b980-7c37-11eb-87e6-22ad7d9a5d8c.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764675-32aa5000-7c37-11eb-90e4-f9c84d174021.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764676-32aa5000-7c37-11eb-9176-1fa208a7b24b.png"></td>
+</tr>
+<tr>
+<td>메인</td>
+<td>계정 정보 변경</td>
+<td>회원탈퇴</td>
+</tr>
+<tr>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764732-41910280-7c37-11eb-9f08-cf6277d0d0a9.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764736-42c22f80-7c37-11eb-8c78-a993a9f8c175.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/109764737-42c22f80-7c37-11eb-8ca8-805649250989.png"></td>
+</tr>
+<tr>
+<td>비밀번호 변경</td>
+<td>알림 설정</td>
+<td>고객센터</td>
+</tr>
+</table>
 </div>
