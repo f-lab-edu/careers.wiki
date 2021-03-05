@@ -50,7 +50,7 @@
 <h4>큐레이터</h4>
 <table>
 <tr>
-<td><img src="https://user-images.githubusercontent.com/59943196/109764658-3047f600-7c37-11eb-81e9-7f58f0cb3b3e.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/110086581-e5181980-7dd5-11eb-8455-88daa569a223.png"></td>
 <td><img src="https://user-images.githubusercontent.com/59943196/109764659-3047f600-7c37-11eb-9748-cb1770c3cd5a.png"></td>
 <td><img src="https://user-images.githubusercontent.com/59943196/109764661-30e08c80-7c37-11eb-8ad1-7b4af030f53d.png"></td>
 </tr>
@@ -69,11 +69,13 @@
 <td><img src="https://user-images.githubusercontent.com/59943196/109764665-30e08c80-7c37-11eb-8e71-0a9dd6eabbe8.png"></td>
 <td><img src="https://user-images.githubusercontent.com/59943196/109764668-31792300-7c37-11eb-8799-9aa42d1cc693.png"></td>
 <td><img src="https://user-images.githubusercontent.com/59943196/109764661-30e08c80-7c37-11eb-8ad1-7b4af030f53d.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/110086574-e3e6ec80-7dd5-11eb-91de-0e4e7b879280.png"></td>
 </tr>
 <tr>
 <td>메인-도움이 된 피드</td>
 <td>메인-작성한 피드</td>
 <td>프로필 편집</td>
+<td>카테고리 설정</td>
 </tr>
 </table>
 
