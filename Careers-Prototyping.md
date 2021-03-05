@@ -34,15 +34,15 @@
 </tr>
 <tr>
 <td><img src="https://user-images.githubusercontent.com/59943196/109764580-16a6ae80-7c37-11eb-8557-f0b5da786225.png"></td>
-<td><img src="https://user-images.githubusercontent.com/59943196/109764584-173f4500-7c37-11eb-833c-0ed76b85b4d0.png"></td>
-<td><img src="https://user-images.githubusercontent.com/59943196/109764586-17d7db80-7c37-11eb-800a-7c0bb75c710e.png"></td>
-<td><img src="https://user-images.githubusercontent.com/59943196/109764656-2f16c900-7c37-11eb-9e9b-9f6b698a3846.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/110128489-2e825c00-7e0a-11eb-8a38-0ac2b2c7392d.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/110128485-2e825c00-7e0a-11eb-9861-632123d85b1e.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/110128482-2d512f00-7e0a-11eb-870e-b8727e21423e.png"></td>
 </tr>
 <tr>
 <td>투표 작성</td>
 <td>투표 보기</td>
-<td>댓글 보기</td>
 <td>댓글 작성</td>
+<td>댓글 수정</td>
 </tr>
 </table>
 <br/>
