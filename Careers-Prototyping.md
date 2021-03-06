@@ -72,7 +72,7 @@
 <tr>
 <td><img src="https://user-images.githubusercontent.com/59943196/109764665-30e08c80-7c37-11eb-8e71-0a9dd6eabbe8.png"></td>
 <td><img src="https://user-images.githubusercontent.com/59943196/109764668-31792300-7c37-11eb-8799-9aa42d1cc693.png"></td>
-<td><img src="https://user-images.githubusercontent.com/59943196/109764661-30e08c80-7c37-11eb-8ad1-7b4af030f53d.png"></td>
+<td><img src="https://user-images.githubusercontent.com/59943196/110207697-913a2d00-7ec8-11eb-8a89-5df1e3f8869f.png"></td>
 <td><img src="https://user-images.githubusercontent.com/59943196/110086574-e3e6ec80-7dd5-11eb-91de-0e4e7b879280.png"></td>
 </tr>
 <tr align="center">
