@@ -5,7 +5,7 @@
 - [화면 구성](https://github.com/f-lab-edu/careers/wiki/Careers-Prototyping)
 
 ## 🤝 Rules
-- [PR]()  
+- [PR](https://github.com/f-lab-edu/careers/wiki/PR-commit-message-rule)  
 - [코딩 컨벤션](https://github.com/f-lab-edu/careers/wiki/Code-style)
 
 ## 😲 Issue
