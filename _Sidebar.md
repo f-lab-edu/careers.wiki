@@ -1,6 +1,6 @@
 ## 📌 Project
 - [API 예시](https://documenter.getpostman.com/view/4733662/TzXxiHhD)
-- [DB 모델링]()
+- [DB 모델링](https://github.com/f-lab-edu/careers/wiki/Careers-ERD)
 - [기능 정의](https://github.com/f-lab-edu/careers/wiki/Use-Case)
 - [화면 구성](https://github.com/f-lab-edu/careers/wiki/Careers-Prototyping)
 
