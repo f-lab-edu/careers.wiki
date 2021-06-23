@@ -9,4 +9,4 @@
 - [코딩 컨벤션](https://github.com/f-lab-edu/careers/wiki/Code-style)
 
 ## 😲 Issue
-- [기록]https://github.com/f-lab-edu/careers/wiki/Record
+- [기록](https://github.com/f-lab-edu/careers/wiki/Record)
