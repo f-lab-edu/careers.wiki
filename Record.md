@@ -1,0 +1,1 @@
+[대규모 트래픽을 고려한 서버 확장 방법](https://morethantoday.tistory.com/75)
