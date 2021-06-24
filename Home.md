@@ -1,4 +1,5 @@
-![Careerly](https://user-images.githubusercontent.com/59943196/123210892-a54c7d80-d4fd-11eb-8fd5-c34abcaa8907.png)
+<>
+![Careerly](https://user-images.githubusercontent.com/59943196/123211524-87334d00-d4fe-11eb-9183-04691fa9af95.png){: width="539" height="348"}
 ![Careers](https://user-images.githubusercontent.com/59943196/122651177-011bad00-d172-11eb-9669-b0af57f4940b.png)
 # What is Careers?
 신뢰할 만한 사람들이 모인 공간에서 비즈니스 인맥을 만들고, 업무 스킬 및 트렌드 정보를 공유하는 Careerly를 모티브로 한 API 서버 프로젝트입니다.
