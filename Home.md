@@ -1,4 +1,4 @@
-<p align="justify" >
+<p align="centor">
 <img src="https://user-images.githubusercontent.com/59943196/123211524-87334d00-d4fe-11eb-9183-04691fa9af95.png" width="40%" height="40%" >
 <img src="https://user-images.githubusercontent.com/59943196/122651177-011bad00-d172-11eb-9669-b0af57f4940b.png" width="40%" height="40%">
 </p>
