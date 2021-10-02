@@ -23,3 +23,10 @@
 
 [Ngrinder를 이용한 성능 테스트](https://morethantoday.tistory.com/85)
 
+-----------------------------------------
+# 임병준
+
+## ⚙ 서비스 확장
+[서버 확장? Scale Up? Scale Out?](https://velog.io/@dnjwm8612/서버-확장-Scale-Up-Scale-Out)
+[다중 서버 환경? 세션 불일치?](https://velog.io/@dnjwm8612/다중-서버-환경-세션-불일치)
+
