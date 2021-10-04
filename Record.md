@@ -1,3 +1,5 @@
+# 이준희
+
 ## ✍로깅
 
 [Logging Framework는 어떤게 좋을까?](https://morethantoday.tistory.com/84)
@@ -23,8 +25,10 @@
 
 [Ngrinder를 이용한 성능 테스트](https://morethantoday.tistory.com/85)
 
------------------------------------------
 # 임병준
+
+## 📄 문서화
+[Logging은 어떤 거로?](https://velog.io/@dnjwm8612/Logging은-어떤-거로)
 
 ## ⚙ 서비스 확장
 [서버 확장? Scale Up? Scale Out?](https://velog.io/@dnjwm8612/서버-확장-Scale-Up-Scale-Out)
