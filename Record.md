@@ -35,3 +35,4 @@
 
 [다중 서버 환경? 세션 불일치?](https://velog.io/@dnjwm8612/다중-서버-환경-세션-불일치)
 
+[Redis? Memcached?](https://velog.io/@dnjwm8612/Session-Storage-Redis-Memcached)
